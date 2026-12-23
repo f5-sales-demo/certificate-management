@@ -11,12 +11,6 @@ jobs:
     name: Current published schema
     runs-on: managed-socketless
     steps:
-    - name: Select the fleet Node.js runtime
-      uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-      with:
-        node-version: '26.15.1' # fleet-node-version
-        package-manager-cache: false
-
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       with:
         persist-credentials: false
@@ -45,7 +39,7 @@ jobs:
         GH_TOKEN: ${{ github.token }}
       run: python3 scripts/resolve_current_artifacts.py --output "$RUNNER_TEMP/current.json" --check
     - name: Preserve schema qualification receipts
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: certificate-schema-linux
         path: '${{ runner.temp }}/current.json
@@ -82,7 +76,7 @@ jobs:
         GH_TOKEN: ${{ github.token }}
       run: python3 scripts/resolve_current_artifacts.py --output "$RUNNER_TEMP/current-builder.json" --check
     - name: Preserve builder qualification receipts
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       with:
         name: certificate-customization
         path: '${{ runner.temp }}/current-builder.json
