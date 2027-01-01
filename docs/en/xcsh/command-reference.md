@@ -31,7 +31,7 @@ For the request-secrets TLS policy, specify `--namespace shared --name ves-io-al
 
 | Flag | Use |
 | --- | --- |
-| `--context-name NAME` | Assert the current online context; does not switch it. Rejected offline. |
+| `--expect-login-profile SELECTOR` | Assert the selected online F5 login profile without switching it. Rejected offline. |
 | `--policy NAMESPACE/NAME` | Policy for canonical retrieval/encryption or certificate operations; defaults to `shared/ves-io-allow-volterra`. Conflicts with explicit policy-retrieval `--namespace`/`--name`. |
 | `--name NAME`, `-n NAMESPACE` | Certificate name/namespace, or policy retrieval target. Certificate namespace otherwise uses `XCSH_NAMESPACE`. |
 | `--key-version UINT32` | Public-key retrieval: 0–4294967295; zero uses the server default, positive values require an exact returned version. |
