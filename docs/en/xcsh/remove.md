@@ -23,7 +23,7 @@ For infrastructure retirement, follow [Terraform Remove](../../terraform/remove/
 
 ## Review and remove the owned certificate
 
-After detaching references, preview the exact certificate name in your authenticated xcsh context. Inspect the saved report before deleting that same name.
+After detaching references, preview the exact certificate name in your authenticated F5 login profile. Inspect the saved report before deleting that same name.
 
 <div data-xcsh-context="shell" data-xcsh-fields="XCSH_NAMESPACE XCSH_CERT_NAME XCSH_WORKDIR">
 
